@@ -3,6 +3,9 @@ import Link from "next/link";
 import OpenInNewWindowIcon from "./assets/icons/open-in-new-window-icon";
 import { links } from "@/lib/utils";
 import { Button } from "./ui/button";
+import posthog from "posthog-js";
+
+const trackResumeClick = () => posthog.capture("resume_click");
 
 export default function Navbar() {
 	const sections = [
@@ -35,6 +38,11 @@ export default function Navbar() {
 								href={section.url}
 								target={
 									section.name === "Resume" ? "_blank" : ""
+								}
+								onClick={
+									section.name === "Resume"
+										? trackResumeClick
+										: undefined
 								}
 							>
 								{section.name}
@@ -69,6 +77,7 @@ export default function Navbar() {
 						<Link
 							className="md:hidden"
 							href={process.env.NEXT_PUBLIC_RESUME_LINK || ""}
+							onClick={trackResumeClick}
 						>
 							<Button className="bg-primary h-8 text-white">
 								Resume
