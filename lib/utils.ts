@@ -33,7 +33,7 @@ export function cn(...inputs: ClassValue[]) {
 
 export const PROJECTS = [
 	{
-		title: "Dealtrak.io",
+		title: "Brand Deal Management Platform",
 		image: "",
 		githubUrl: "",
 		projectUrl: "",
@@ -51,7 +51,7 @@ export const PROJECTS = [
 		],
 	},
 	{
-		title: "Crawlhunt",
+		title: "AI SEO Audit Platform",
 		image: "",
 		githubUrl: "",
 		projectUrl: "",
