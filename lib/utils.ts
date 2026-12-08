@@ -62,7 +62,7 @@ export const PROJECTS = [
 	{
 		title: "WhatsApp AI Agent",
 		image: "",
-		githubUrl: "",
+		githubUrl: "https://github.com/pranayjaulkar/whatsapp-n8n-agent",
 		projectUrl: "",
 		description:
 			"An AI-powered WhatsApp support agent built with n8n, supporting AI models compatible with n8n's Agent Node for automated customer interactions. Integrates Evolution API, Google OAuth, and the Google Sheets API to automate messaging and manage configurable business data.",
