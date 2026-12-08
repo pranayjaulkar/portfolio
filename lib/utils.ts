@@ -33,6 +33,47 @@ export function cn(...inputs: ClassValue[]) {
 
 export const PROJECTS = [
 	{
+		title: "Dealtrak.io",
+		image: "",
+		githubUrl: "",
+		projectUrl: "",
+		description:
+			"A multi-tenant SaaS platform for managing influencer-brand deals. Manages brand partnerships, creators, invoices, documents, and deal workflows, with REST APIs and dashboards for deal tracking, revenue forecasting, payment status, promotion deadlines, and creator/brand management. Implements RBAC, team management, and payment workflows, deployed with Docker and Nginx on DigitalOcean.",
+		technologies: [
+			"React",
+			"Typescript",
+			"Node.js",
+			"Express",
+			"PostgreSQL",
+			"Docker",
+			"Nginx",
+			"DigitalOcean",
+		],
+	},
+	{
+		title: "Crawlhunt",
+		image: "",
+		githubUrl: "",
+		projectUrl: "",
+		description:
+			"A full-stack AI-powered SEO auditing platform with website crawling, technical SEO analysis, Core Web Vitals monitoring, and automated issue detection. Includes AI-powered SEO fixes, redirects, structured data, sitemap management, and platform integrations, built collaboratively as a production application.",
+		technologies: ["AI", "SEO", "Web Crawling", "Core Web Vitals"],
+	},
+	{
+		title: "WhatsApp AI Agent",
+		image: "",
+		githubUrl: "",
+		projectUrl: "",
+		description:
+			"An AI-powered WhatsApp support agent built with n8n, supporting AI models compatible with n8n's Agent Node for automated customer interactions. Integrates Evolution API, Google OAuth, and the Google Sheets API to automate messaging and manage configurable business data.",
+		technologies: [
+			"n8n",
+			"Evolution API",
+			"Google OAuth",
+			"Google Sheets API",
+		],
+	},
+	{
 		title: "Zest",
 		description:
 			"Zest is a dynamic e-commerce CMS that enables users to create and manage customizable clothing stores with ease. Built on Next.js for both frontend and backend, it integrates Clerk.js for authentication, Stripe for secure payments, and a Supabase + Prisma stack for reliable data management. The platform features a modern, responsive UI powered by ShadCN and Tailwind CSS, while Cloudinary ensures fast and optimized media delivery offering a complete, scalable solution for online store management.",
