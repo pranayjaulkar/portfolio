@@ -34,7 +34,7 @@ export function cn(...inputs: ClassValue[]) {
 export const PROJECTS = [
 	{
 		title: "Brand Deal Management Platform",
-		image: "",
+		image: "/brand-deals.jpg",
 		githubUrl: "",
 		projectUrl: "",
 		description:
@@ -52,7 +52,7 @@ export const PROJECTS = [
 	},
 	{
 		title: "AI SEO Audit Platform",
-		image: "",
+		image: "/seo-audit.jpg",
 		githubUrl: "",
 		projectUrl: "",
 		description:
@@ -61,7 +61,7 @@ export const PROJECTS = [
 	},
 	{
 		title: "WhatsApp AI Agent",
-		image: "",
+		image: "/whatsapp-agent.jpg",
 		githubUrl: "https://github.com/pranayjaulkar/whatsapp-n8n-agent",
 		projectUrl: "",
 		description:
